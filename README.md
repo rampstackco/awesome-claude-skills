@@ -1,3 +1,15 @@
+<!-- RampStack header - see LICENSE for upstream attribution -->
+
+> **About this repo**: This is a curated discovery list of Claude Skills, resources, and tools, maintained by [rampstackco](https://github.com/rampstackco) as part of the [Claude Skills family](https://github.com/rampstackco/claude-skills).
+>
+> The content below is sourced from [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) (Apache-2.0), with permission via license terms. Original Composio attribution and branding preserved as required. RampStack-specific curation will be added in upcoming updates.
+>
+> See [LICENSE](LICENSE) and [NOTICE](NOTICE) for full attribution and license terms.
+
+---
+
+<!-- Original upstream content follows below, preserved per Apache-2.0 §4 -->
+
 <h1 align="center">Awesome Claude Skills</h1>
 
 <p align="center">
