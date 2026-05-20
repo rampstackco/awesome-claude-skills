@@ -1,0 +1,17 @@
+awesome-claude-skills
+Copyright 2024 ComposioHQ (original work)
+Copyright 2026 RampStack (modifications and additions)
+
+This product includes software developed by ComposioHQ
+(https://github.com/ComposioHQ/awesome-claude-skills).
+
+Upstream did not ship a separate NOTICE file at the time this fork was
+established; the upstream README declares Apache-2.0 licensing for the
+project. RampStack adopts that declared intent in this fork by adding
+this NOTICE and a LICENSE file conforming to Apache-2.0.
+
+Original Composio branding, banners, social links, and curated content
+within README.md are preserved as authored by ComposioHQ. RampStack
+modifications consist of: this NOTICE file, the LICENSE file, a small
+RampStack header block prepended to README.md, and repository
+infrastructure (.gitignore, GitHub settings).
